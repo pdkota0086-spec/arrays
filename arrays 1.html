@@ -1,0 +1,17 @@
+<html>
+    <body>
+        <h1>arrays</h1>
+        <p id="qwerty"></p>
+        <p id="ere"></p>
+        <p id="cxz"></p>
+        <p id="bnm"></p>
+        <script>
+            var fruits=["banana","apple","dragonfruit","litchi","guava","kiwi"];
+            document.getElementById("qwerty").innerHTML=fruits[3];
+            document.getElementById("ere").innerHTML=fruits.join("+");
+            document.getElementById("cxz").innerHTML=fruits;
+            fruits.pop();
+            document.getElementById("bnm").innerHTML=fruits;
+        </script>
+    </body>
+</html>
